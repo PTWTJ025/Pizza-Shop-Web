@@ -1,0 +1,161 @@
+{
+  "pizzas": [
+    {
+      "name": "Pepperoni Supreme",
+      "price": 199,
+      "stock": 15,
+      "picture": "https://images.unsplash.com/photo-1628840042765-356cda07504e?w=800&q=80",
+      "description": "พิซซ่าเปปเปอโรนี่สุดพรีเมียม เต็มไปด้วยเนื้อเปปเปอโรนี่คุณภาพดีนำเข้าจากอิตาลี โรยหน้าด้วยชีสโมสซาเรลล่าแท้ 100% ราดซอสมะเขือเทศสูตรพิเศษ"
+    },
+    {
+      "name": "Hawaiian Paradise",
+      "price": 189,
+      "stock": 20,
+      "picture": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800&q=80",
+      "description": "พิซซ่าฮาวายเอี้ยนสไตล์แปซิฟิก แฮมหั่นชิ้นใหญ่คัดพิเศษ สับปะรดหวานฉ่ำจากภูเก็ต ผสมผสานกับชีสเข้มข้น สร้างรสชาติหวานเค็มลงตัว"
+    },
+    {
+      "name": "Margherita Classic",
+      "price": 179,
+      "stock": 25,
+      "picture": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=800&q=80",
+      "description": "พิซซ่ามาร์เกอริต้าสูตรดั้งเดิมจากเมืองนาโปลี มะเขือเทศสดจากฟาร์ม ชีสโมสซาเรลล่าบัฟฟาโล่ ใบโหระพาสด ราดน้ำมันมะกอกเอ็กซ์ตร้าเวอร์จิ้น"
+    },
+    {
+      "name": "Meat Lovers Deluxe",
+      "price": 249,
+      "stock": 10,
+      "picture": "https://images.unsplash.com/photo-1571997478779-2adcbbe9ab2f?w=800&q=80",
+      "description": "พิซซ่าสำหรับสายเนื้อตัวจริง เต็มไปด้วยแฮมรมควัน เบคอนกรอบ ไส้กรอกอิตาเลียน เปปเปอโรนี่ และเนื้อวัวบด ทุกชิ้นคัดสรรคุณภาพพรีเมียม"
+    },
+    {
+      "name": "Seafood Sensation",
+      "price": 239,
+      "stock": 12,
+      "picture": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=800&q=80",
+      "description": "พิซซ่าซีฟู้ดสุดพิเศษ กุ้งแม่น้ำตัวโต หอยเชลล์นิวซีแลนด์ ปลาหมึกสดจากอ่าวไทย ผสมซอสครีมขาว โรยพาร์สลีย์สด หอมกลิ่นทะเล"
+    },
+    {
+      "name": "Garden Vegetarian",
+      "price": 169,
+      "stock": 30,
+      "picture": "https://images.unsplash.com/photo-1511689660979-10d2b1aada49?w=800&q=80",
+      "description": "พิซซ่าผักสวนสุขภาพ เห็ดสดหลากชนิด พริกหยวกสามสี มะเขือเทศราชินี มะกอกดำ หัวหอมม่วง ซูกินี่ ราดซอสมะเขือเทศออร์แกนิค"
+    },
+    {
+      "name": "BBQ Chicken Feast",
+      "price": 219,
+      "stock": 18,
+      "picture": "https://images.unsplash.com/photo-1565299507177-b0ac66763828?w=800&q=80",
+      "description": "พิซซ่าไก่บาร์บีคิวสไตล์อเมริกัน ไก่ย่างชิ้นใหญ่หมักซอสบาร์บีคิวเข้มข้น หัวหอมคาราเมล เบคอนกรอบ โรยชีสชีดดาร์ ราดซอสบาร์บีคิวพิเศษ"
+    },
+    {
+      "name": "Four Cheese Heaven",
+      "price": 229,
+      "stock": 14,
+      "picture": "https://i.ytimg.com/vi/GjPWpHa-tw0/maxresdefault.jpg",
+      "description": "พิซซ่า 4 ชีสสุดเข้มข้น โมสซาเรลล่าเนื้อนุ่ม ชีดดาร์เข้มข้น พาร์เมซานหอมกรุ่น กอร์กอนโซล่าเค็มนิดๆ ผสมผสานกันอย่างลงตัว"
+    },
+    {
+      "name": "Spicy Thai Fusion",
+      "price": 209,
+      "stock": 22,
+      "picture": "https://images.unsplash.com/photo-1593560708920-61dd98c46a4e?w=800&q=80",
+      "description": "พิซซ่าฟิวชั่นสไตล์ไทย ไก่ผัดพริกเผา กะเพราสด พริกขี้หนูสวน หอมแดง ราดซอสต้มยำกุ้ง โรยชีสโมสซาเรลล่า รสชาติเผ็ดร้อนจี๊ดจ๊าด"
+    },
+    {
+      "name": "Truffle Mushroom Premium",
+      "price": 279,
+      "stock": 8,
+      "picture": "https://images.unsplash.com/photo-1595854341625-f33ee10dbf94?w=800&q=80",
+      "description": "พิซซ่าเห็ดทรัฟเฟิลพรีเมียม เห็ดพอร์ชินี่ เห็ดชิเมจิ เห็ดเป๋าฮื้อ ราดซอสครีมทรัฟเฟิล โรยชีสพาร์เมซาน หยดน้ำมันทรัฟเฟิล หรูหราระดับมิชลิน"
+    },
+    {
+      "name": "Mexican Fiesta",
+      "price": 219,
+      "stock": 16,
+      "picture": "https://images.unsplash.com/photo-1534308983496-4fabb1a015ee?w=800&q=80",
+      "description": "พิซซ่าเม็กซิกันสุดจัดจ้าน เนื้อวัวบดปรุงรสเม็กซิกัน พริกฮาลาปีโญ่ มะเขือเทศสับ หัวหอม ถั่วดำ โรยชีสชีดดาร์ ราดซอสซัลซ่า"
+    },
+    {
+      "name": "Salmon Teriyaki",
+      "price": 259,
+      "stock": 10,
+      "picture": "https://images.unsplash.com/photo-1574126154517-d1e0d89ef734?w=800&q=80",
+      "description": "พิซซ่าแซลมอนเทริยากิสไตล์ญี่ปุ่น แซลมอนย่างราดซอสเทริยากิ ผักกาดหอม อะโวคาโด งาขาว โรยสาหร่ายอบกรอบ ผสมผสานรสชาติตะวันออก"
+    }
+  ],
+  "sizes": [
+    {
+      "name": "S (Small)",
+      "price": 0,
+      "description": "ขนาดเล็ก 6 นิ้ว เหมาะสำหรับ 1 คน"
+    },
+    {
+      "name": "M (Medium)",
+      "price": 30,
+      "description": "ขนาดกลาง 9 นิ้ว เหมาะสำหรับ 1-2 คน"
+    },
+    {
+      "name": "L (Large)",
+      "price": 60,
+      "description": "ขนาดใหญ่ 12 นิ้ว เหมาะสำหรับ 2-3 คน"
+    },
+    {
+      "name": "XL (Extra Large)",
+      "price": 90,
+      "description": "ขนาดพิเศษ 15 นิ้ว เหมาะสำหรับ 3-4 คน"
+    }
+  ],
+  "types": [
+    {
+      "name": "บางกรอบ (Thin Crust)",
+      "price": 0,
+      "description": "แป้งบางกรอบ เนื้อแป้งบางเบา กรอบนอกนุ่มใน"
+    },
+    {
+      "name": "หนานุ่ม (Thick Crust)",
+      "price": 20,
+      "description": "แป้งหนานุ่ม เนื้อแป้งหนาฟู นุ่มทุกคำ"
+    },
+    {
+      "name": "ขอบชีส (Cheese Crust)",
+      "price": 40,
+      "description": "ขอบชีสพิเศษ ชีสโมสซาเรลล่าไหลเยิ้ม อร่อยเข้มข้น"
+    }
+  ],
+  "users": [
+    {
+      "email": "owner@pizzablack.com",
+      "password": "123456",
+      "type": "owner",
+      "name": "สมชาย ใจดี",
+      "phone": "0812345678",
+      "address": "123 ถนนพิซซ่า แขวงอาหารอร่อย เขตกรุงเทพ กรุงเทพมหานคร 10110"
+    },
+    {
+      "email": "customer1@example.com",
+      "password": "123456",
+      "type": "customer",
+      "name": "สมหญิง รักพิซซ่า",
+      "phone": "0823456789",
+      "address": "456 ถนนลูกค้า แขวงซื้อของ เขตช้อปปิ้ง กรุงเทพมหานคร 10220"
+    },
+    {
+      "email": "customer2@example.com",
+      "password": "123456",
+      "type": "customer",
+      "name": "สมศักดิ์ ชอบกิน",
+      "phone": "0834567890",
+      "address": "789 ถนนอิ่มท้อง แขวงกินดี เขตอยู่สบาย กรุงเทพมหานคร 10330"
+    },
+    {
+      "email": "customer3@example.com",
+      "password": "123456",
+      "type": "customer",
+      "name": "สมใจ หิวข้าว",
+      "phone": "0845678901",
+      "address": "321 ถนนสุขใจ แขวงมีความสุข เขตสบายใจ กรุงเทพมหานคร 10440"
+    }
+  ]
+}

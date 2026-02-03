@@ -1,0 +1,16 @@
+{
+    "name": "pizza-black/supabase-app",
+    "description": "Pizza Black application with Supabase database",
+    "require": {
+        "php": ">=7.4",
+        "ext-pdo": "*",
+        "ext-pdo_pgsql": "*",
+        "firebase/php-jwt": "^6.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    }
+}
+
